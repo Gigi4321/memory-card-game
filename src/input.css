@@ -1,0 +1,36 @@
+@import "tailwindcss";
+body {
+  background: #fbfaee;
+}
+.container {
+  @apply mx-auto;
+}
+.layer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 2rem;
+}
+.img-holder{
+    border-radius: 2rem;
+background: #FFD9DD;
+box-shadow: 0 20px 40px 0 rgba(92, 63, 67, 0.08), 0 -6px 0 0 rgba(0, 0, 0, 0.05) inset, 0 6px 10px 0 rgba(255, 255, 255, 0.80) inset;
+transform: rotateY(180deg);
+}
+
+.img-holder,.layer{
+    backface-visibility: hidden;
+}
+.layer{
+    border-radius: 2rem;
+background: #FFF;
+box-shadow: 0 20px 40px 0 rgba(92, 63, 67, 0.08), 0 -6px 0 0 rgba(0, 0, 0, 0.05) inset, 0 6px 10px 0 rgba(255, 255, 255, 0.80) inset;
+}
+.card-holder{
+    perspective: 1000px;
+}
+.card {
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}

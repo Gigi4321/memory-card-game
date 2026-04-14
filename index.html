@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="src/output.css" />
+
+    <link rel="stylesheet" href="src/all.min.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <section class="p-4 md:px-[200px]">
+      <div class="flex justify-center mb-6">
+        <button id="restartBtn" class="bg-[#E5BDC1] hover:bg-[#D37A92] text-white font-bold py-2 px-6 rounded-full transition-colors duration-300">
+          Restart
+        </button>
+      </div>
+      <div class="container w-fit">
+        <div
+          class="cards grid grid-cols-3 md:grid-cols-4 bg-[#F5F4E8] p-4 rounded-2xl overflow-hidden gap-4 md:gap-10"
+          id="imageContainer"
+        ></div>
+      </div>
+    </section>
+    <script src="js/js.js"></script>
+  </body>
+</html>
+
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
